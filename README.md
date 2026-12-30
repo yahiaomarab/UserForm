@@ -1,27 +1,33 @@
-# Loginform
+# User Form — Angular + Ionic
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.2.5.
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-## Development server
+A login/user-form app built with Angular, Ionic, PrimeNG and a local JSON-server backend.
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+## Features
 
-## Code scaffolding
+- Login form with validation and toast notifications (ngx-toastr)
+- PrimeNG + PrimeFlex + Bootstrap UI components
+- Mock REST backend with json-server (`db.json`)
+- Ionic build/serve scripts included
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+## Tech Stack
 
-## Build
+- Angular 16 · TypeScript · Ionic
+- PrimeNG · Bootstrap · json-server
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+## Getting Started
 
-## Running unit tests
+```bash
+npm install
+npm start        # ng serve → http://localhost:4200
+npm run build
+```
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+## Status
 
-## Running end-to-end tests
+Learning project (2024).
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+---
 
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer · [LinkedIn](https://www.linkedin.com/in/yahia-omar-169830284/)
