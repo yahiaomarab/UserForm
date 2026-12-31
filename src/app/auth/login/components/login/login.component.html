@@ -6,13 +6,11 @@
       <div class="col col-xl-10">
         <div class="card" style="border-radius: 1rem">
           <div class="row g-0">
-            <div class="col-md-6 col-lg-5 d-none d-md-block">
-              <img
-                src="https://mdbcdn.b-cdn.net/img/Photos/new-templates/bootstrap-login-form/img1.webp"
-                alt="login form"
-                class="img-fluid"
-                style="border-radius: 1rem 0 0 1rem"
-              />
+            <div class="col-md-6 col-lg-5 d-none d-md-flex login-brand-panel">
+              <div>
+                <span class="h2 fw-bold d-block">Market</span>
+                <p class="mb-0">Welcome back — sign in to continue.</p>
+              </div>
             </div>
             <div class="col-md-6 col-lg-7 d-flex align-items-center">
               <div class="card-body p-4 p-lg-5 text-black">
@@ -29,11 +27,11 @@
                     Sign into your account
                   </h5>
                   <div class="form-outline mb-4">
-                    <label class="form-label" for="form2Example17"
+                    <label class="form-label" for="loginEmail"
                       >Email address</label
                     >
                     <input
-                      name="email"
+                      id="loginEmail" name="email" autocomplete="email"
                       type="email"
                       class="form-control"
                       placeholder="Enter your Email"
@@ -67,11 +65,11 @@
                     </div>
                   </div>
                   <div class="form-outline mb-4">
-                    <label class="form-label" for="form2Example18"
+                    <label class="form-label" for="loginPassword"
                       >Password</label
                     >
                     <input
-                      name="password"
+                      id="loginPassword" name="password" autocomplete="current-password"
                       type="password"
                       class="form-control"
                       placeholder="Enter your password"
